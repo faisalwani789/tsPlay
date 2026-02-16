@@ -13,7 +13,10 @@ export class TodoRoutes{
     };
     private initializeRoutes(){
         this.router.get('/',this.todoController.getTodos)
+        this.router.get('/:id',this.todoController.getTodo)
         this.router.post('/',this.todoController.addTodo)
+        this.router.patch('/',this.todoController.updateTodo)
+        this.router.delete('/',this.todoController.deleteTodo)
     }
     
 }
